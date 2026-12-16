@@ -21,6 +21,6 @@ class Migration(migrations.Migration):
                 ('password', models.CharField(max_length=200)),
                 ('email', models.EmailField(max_length=254, unique=True)),
             ],
-            bases=(models.Model, api.models.BaseModel),
+            bases=(models.Model,),
         ),
     ]
